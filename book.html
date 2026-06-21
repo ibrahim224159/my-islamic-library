@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قراءة: صحيح البخاري</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcfbf9;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { margin: 0; font-size: 20px; }
+        .back-btn {
+            color: white;
+            text-decoration: none;
+            background: #34495e;
+            padding: 8px 15px;
+            border-radius: 4px;
+        }
+        .main-content {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+        /* القائمة الجانبية للفصول */
+        .sidebar {
+            width: 250px;
+            background-color: #f0f2f5;
+            border-left: 1px solid #e0e0e0;
+            padding: 15px;
+            overflow-y: auto;
+        }
+        .sidebar h3 { color: #2c3e50; margin-top: 0; }
+        .sidebar ul { list-style: none; padding: 0; }
+        .sidebar li a {
+            display: block;
+            padding: 10px;
+            color: #333;
+            text-decoration: none;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .sidebar li a:hover, .sidebar li a.active {
+            background-color: #27ae60;
+            color: white;
+            border-radius: 4px;
+        }
+        /* منطقة نص الكتاب */
+        .book-reader {
+            flex: 1;
+            padding: 30px;
+            overflow-y: auto;
+            line-height: 1.8;
+            font-size: 20px;
+            color: #222;
+            text-align: justify;
+        }
+        .hadith-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            margin-bottom: 25px;
+            border-right: 5px solid #27ae60;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>صحيح البخاري</h1>
+    <a href="index.html" class="back-btn">العودة للرئيسية →</a>
+</header>
+
+<div class="main-content">
+    <!-- قائمة الأبواب الجانبية -->
+    <div class="sidebar">
+        <h3>أبواب الكتاب</h3>
+        <ul>
+            <li><a href="#" class="active">1. بدء الوحي</a></li>
+            <li><a href="#">2. كتاب الإيمان</a></li>
+            <li><a href="#">3. كتاب العلم</a></li>
+            <li><a href="#">4. كتاب الوضوء</a></li>
+        </ul>
+    </div>
+
+    <!-- نص الكتاب -->
+    <div class="book-reader">
+        <h2>بَاب كَيْفَ كَانَ بَدْءُ الْوَحْيِ إِلَى رَسُولِ اللَّهِ ﷺ</h2>
+        
+        <div class="hadith-card">
+            <p>عَنْ عَمْرَ بْنَ سَعِيدٍ، عَنْ عَلْقَمَةَ بْنِ وَقَّاصٍ اللَّيْثِيِّ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ عَلَى الْمِنْبَرِ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:</p>
+            <strong style="color: #c0392b;">"إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ".</strong>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
